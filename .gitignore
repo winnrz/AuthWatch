@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Sample log datasets used as pipeline input (exempt from *.log rule above)
+!data/**/*.log
