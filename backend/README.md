@@ -22,13 +22,13 @@ This creates `.venv` and installs the locked dependencies from `uv.lock`. If Pyt
 Development server, which reloads on code changes:
 
 ```bash
-uv run fastapi dev authwatch/main.py
+uv run fastapi dev authwatch/api/main.py
 ```
 
 Production mode, with no reload:
 
 ```bash
-uv run fastapi run authwatch/main.py
+uv run fastapi run authwatch/api/main.py
 ```
 
 The server listens on http://127.0.0.1:8000. Interactive API docs are at http://127.0.0.1:8000/docs.
